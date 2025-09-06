@@ -1,0 +1,398 @@
+[
+  {
+    "SN": 1,
+    "Surname": "ABITE",
+    "Othername": "FLORENCE LOVEDAY",
+    "Email": "florenceabite@gmail.com",
+    "Phone": "(+23480) 34 21 40 16",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0001"
+  },
+  {
+    "SN": 2,
+    "Surname": "BURUBOYEFE",
+    "Othername": "EBIFIE",
+    "Email": "",
+    "Phone": "(+23480) 69 29 27 04",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": ""
+  },
+  {
+    "SN": 3,
+    "Surname": "CHIZOBA",
+    "Othername": "VICTORY ONYECHUKWU",
+    "Email": "chizoba.victory1@gmail.com",
+    "Phone": "(+23481) 82 18 35 90",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0002"
+  },
+  {
+    "SN": 4,
+    "Surname": "DAVID",
+    "Othername": "OLAKUNLE BENJAMIN",
+    "Email": "olabenjaminola@gmail.com",
+    "Phone": "(+23480) 33 77 30 72",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0003"
+  },
+  {
+    "SN": 5,
+    "Surname": "NKEMJIKA",
+    "Othername": "MATHEW KYRIAN",
+    "Email": "kyrianmat@gmail.com",
+    "Phone": "(+23470) 63 84 23 04",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0004"
+  },
+  {
+    "SN": 6,
+    "Surname": "NWAIGWE",
+    "Othername": "ERICA",
+    "Email": "chiomaerica@yahoo.com",
+    "Phone": "(+23470) 36 59 61 77",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0005"
+  },
+  {
+    "SN": 7,
+    "Surname": "OGBARI",
+    "Othername": "FREDERICK",
+    "Email": "fredogbari@yahoo.com",
+    "Phone": "(+23480) 37 08 62 14",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0006"
+  },
+  {
+    "SN": 8,
+    "Surname": "OGOKE",
+    "Othername": "DAVID ANAYO",
+    "Email": "davesworld@gmail.com",
+    "Phone": "(+23470) 35 83 66 22",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0007"
+  },
+  {
+    "SN": 9,
+    "Surname": "ONOYIVWE",
+    "Othername": "ENIFOME ANNE",
+    "Email": "fome_net@yahoo.com",
+    "Phone": "(+23480) 33 99 81 67",
+    "Program": "68760b4c8ff2de887ff55ce1",
+    "Matric": "PG.2024/PGDBA/RSUBS/0008"
+  },
+  {
+    "SN": 10,
+    "Surname": "IGBIKIBERESIMA",
+    "Othername": "BENSON",
+    "Email": "bensonigberesima@gmail.com",
+    "Phone": "(+23480) 66 67 26 94",
+    "Program": "68760bc68ff2de887ff55ce4",
+    "Matric": "PG.2024/MSC/RSUBS/0001"
+  },
+  {
+    "SN": 11,
+    "Surname": "IGWE",
+    "Othername": "CHINYERE",
+    "Email": "cigwe1865@yahoo.com",
+    "Phone": "(+23480) 33 05 87 65",
+    "Program": "68760bc68ff2de887ff55ce4",
+    "Matric": "PG.2024/MSC/RSUBS/0002"
+  },
+  {
+    "SN": 12,
+    "Surname": "OLUKAEIRE",
+    "Othername": "PRINCE AWALANTA",
+    "Email": "pejire@yahoo.com",
+    "Phone": "(+23480) 64 07 16 67",
+    "Program": "68760bc68ff2de887ff55ce4",
+    "Matric": "PG.2024/MSC/RSUBS/0003"
+  },
+  {
+    "SN": 13,
+    "Surname": "AGARA",
+    "Othername": "OLORUNTOBI",
+    "Email": "",
+    "Phone": "(+23481) 60 04 60 84",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": ""
+  },
+  {
+    "SN": 14,
+    "Surname": "BEREBA",
+    "Othername": "ISHMAEL FESTUS",
+    "Email": "berebaishmael@gmail.com",
+    "Phone": "(+23470) 34 49 66 87",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0001"
+  },
+  {
+    "SN": 15,
+    "Surname": "BRIGGS",
+    "Othername": "ESTHER DEINMA",
+    "Email": "deinbruse13@gmail.com",
+    "Phone": "(+23481) 25 89 00 02",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0002"
+  },
+  {
+    "SN": 16,
+    "Surname": "BRIGGS",
+    "Othername": "MONIMA BAJ",
+    "Email": "briggsbam@gmail.com",
+    "Phone": "(+23480) 38 90 64 09",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0003"
+  },
+  {
+    "SN": 17,
+    "Surname": "DAUDU",
+    "Othername": "PROSPER",
+    "Email": "prosperdaudu20@gmail.com",
+    "Phone": "(+23490) 35 70 02 75",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0004"
+  },
+  {
+    "SN": 18,
+    "Surname": "EIGBULESE",
+    "Othername": "INNOCENT",
+    "Email": "",
+    "Phone": "(+23480) 55 85 10 06",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0005"
+  },
+  {
+    "SN": 19,
+    "Surname": "MADUFOROH",
+    "Othername": "COLLINS",
+    "Email": "collinsudochukwu@gmail.com",
+    "Phone": "(+23480) 39 53 22 23",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0006"
+  },
+  {
+    "SN": 20,
+    "Surname": "NWAELIDOH",
+    "Othername": "ERNEST",
+    "Email": "erniezreal@yahoo.com",
+    "Phone": "(+23480) 35 25 10 43",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0007"
+  },
+  {
+    "SN": 21,
+    "Surname": "OBARIJIMA",
+    "Othername": "EMMANUEL AKARADA",
+    "Email": "",
+    "Phone": "(+23480) 56 84 26 69",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": ""
+  },
+  {
+    "SN": 22,
+    "Surname": "OKEZIE",
+    "Othername": "CHIBUZO NNAMDI",
+    "Email": "okeziecn@gmail.com",
+    "Phone": "(+23490) 99 13 40 45",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0008"
+  },
+  {
+    "SN": 23,
+    "Surname": "OLADIPO",
+    "Othername": "BOLARINWO KENANIAH",
+    "Email": "bolarinwaoladipo@gmail.com",
+    "Phone": "(+23480) 98 88 40 34",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0009"
+  },
+  {
+    "SN": 24,
+    "Surname": "ORLU-WEHUJE",
+    "Othername": "KHALIF IKEGURRU",
+    "Email": "khalifikeguru@gmail.com",
+    "Phone": "(+23470) 65 47 31 07",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0010"
+  },
+  {
+    "SN": 25,
+    "Surname": "OYUDO",
+    "Othername": "CHIAMAKA CHINENYE",
+    "Email": "amakachinenye86@gmail.com",
+    "Phone": "(+23490) 21 42 48 54",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0011"
+  },
+  {
+    "SN": 26,
+    "Surname": "SALAKO",
+    "Othername": "OLUDAYO PETER",
+    "Email": "oludayosalako3@gmail.com",
+    "Phone": "(+23481) 34 58 22 30",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0012"
+  },
+  {
+    "SN": 27,
+    "Surname": "UCHENNA",
+    "Othername": "FAVOUR",
+    "Email": "uchennaedward6@gmail.com",
+    "Phone": "(+23490) 21 42 48 54",
+    "Program": "68760bdd8ff2de887ff55ce7",
+    "Matric": "PG.2024/MBA/RSUBS/0013"
+  },
+  {
+    "SN": 28,
+    "Surname": "ADEWALE",
+    "Othername": "SOLOMON",
+    "Email": "solomon4qs@yahoo.com",
+    "Phone": "(+23490) 39 50 02 23",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0001"
+  },
+  {
+    "SN": 29,
+    "Surname": "ADEYEMI",
+    "Othername": "AANUOLUWAPO JONATHAN",
+    "Email": "jonathanadeyemi10@gmail.com",
+    "Phone": "(+185) 73 85 60 29",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0002"
+  },
+  {
+    "SN": 30,
+    "Surname": "CHUKWU",
+    "Othername": "PRECIOUS ANYIM",
+    "Email": "chukwu.precious.anyim@gmail.com",
+    "Phone": "(+23481) 34 92 75 92",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": ""
+  },
+  {
+    "SN": 31,
+    "Surname": "EWANEHI",
+    "Othername": "SOLOMON OSEGHALE THEOPHILUS",
+    "Email": "sewanehi@solewantgroup.com",
+    "Phone": "(+23480) 32 03 34 99",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0003"
+  },
+  {
+    "SN": 32,
+    "Surname": "EZE-EKPO",
+    "Othername": "CHINEDU",
+    "Email": "ezechinedueze@gmail.com",
+    "Phone": "(+23480) 32 75 65 05",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0013"
+  },
+  {
+    "SN": 33,
+    "Surname": "IBEKWE",
+    "Othername": "CHINWE ANNMARY",
+    "Email": "martinsannmary@yahoo.com",
+    "Phone": "(+23480) 36 74 20 42",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0004"
+  },
+  {
+    "SN": 34,
+    "Surname": "IBRAHIM",
+    "Othername": "KAZEEM",
+    "Email": "ibrahimkazeem_ola@yahoo.com",
+    "Phone": "(+23480) 34 45 49 59",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0005"
+  },
+  {
+    "SN": 35,
+    "Surname": "MICAH",
+    "Othername": "HENRY SEYEIFA",
+    "Email": "henrymicah2025@gmail.com",
+    "Phone": "(+23490) 18 02 13 46",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0006"
+  },
+  {
+    "SN": 36,
+    "Surname": "NABHEL",
+    "Othername": "DIKE",
+    "Email": "dikenabhel@gmail.com",
+    "Phone": "(+23480) 33 38 29 25",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0007"
+  },
+  {
+    "SN": 37,
+    "Surname": "NWOBILOR",
+    "Othername": "UGOCHUKWU",
+    "Email": "nwobilor1@yahoo.com",
+    "Phone": "(+23480) 32 44 55 65",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": ""
+  },
+  {
+    "SN": 38,
+    "Surname": "ODUNZE",
+    "Othername": "OKECHUKWU IHEKWOABA",
+    "Email": "okeyodunze@gmail.com",
+    "Phone": "(+23480) 33 09 89 08",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0008"
+  },
+  {
+    "SN": 39,
+    "Surname": "OGHALE",
+    "Othername": "EDAFE ADIUDE",
+    "Email": "adiude@yahoo.com",
+    "Phone": "(+23480) 38 65 14 79",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0014"
+  },
+  {
+    "SN": 40,
+    "Surname": "OHANUGO",
+    "Othername": "QUEENDERLINE CHINEYE",
+    "Email": "qezeus@gmail.com",
+    "Phone": "(+23480) 34 44 86 30",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0009"
+  },
+  {
+    "SN": 41,
+    "Surname": "OLAIYA",
+    "Othername": "OLADAPO FEMI",
+    "Email": "dapoolaiya@gmail.com",
+    "Phone": "(+23480) 37 40 41 28",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0010"
+  },
+  {
+    "SN": 42,
+    "Surname": "UMAHI",
+    "Othername": "AUGUSTINE CHUKWU",
+    "Email": "austinumahi@gmail.com",
+    "Phone": "(+23480) 33 10 21 39",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0011"
+  },
+  {
+    "SN": 43,
+    "Surname": "USELE",
+    "Othername": "BENJAMIN EGWOLO",
+    "Email": "ben.usele@yahoo.com",
+    "Phone": "(+23480) 63 30 20 07",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0012"
+  },
+  {
+    "SN": 44,
+    "Surname": "WOKE",
+    "Othername": "CHUKWUEMEKA",
+    "Email": "",
+    "Phone": "",
+    "Program": "6879196f248781a6e02c34a1",
+    "Matric": "PG.2024/DBA/RSUBS/0015"
+  }
+]
