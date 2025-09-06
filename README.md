@@ -19,3 +19,5 @@ The Z1LMS platform is composed of the following portals:
 -   **[Admission Cron Job](./admission-cron/README.md)**: A scheduled task for managing the admission process.
 
 Please refer to the README file in each portal's directory for more detailed information.
+
+You would need to add this mongodb.pem file to your local device and set the correct path in the env file, to be able to connect to the database.
